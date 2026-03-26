@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="result">
+        <p class="title">Your Result</p>
+        <div class="ui-interface">
+          <div class="circle">
+            <p class="result-ui">76</p>
+            <p>of 100</p>
+          </div>
+        </div>
+        <p class="output">Great</p>
+        <p class="msg">
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
+      </section>
+      <section class="summary">
+        <p class="summary-title">Summary</p>
+        <div class="summary-box">
+          <div class="box one">
+            <p class="wrap">
+              <img
+                src="assets/images/icon-reaction.svg"
+                alt="a svg for reaction"
+              />
+              Reaction
+            </p>
+            <p><span class="user-score">80</span> / 100</p>
+          </div>
+          <div class="box two">
+            <p class="wrap">
+              <img src="assets/images/icon-memory.svg" alt="a svg for memory" />
+              Memory
+            </p>
+            <p><span class="user-score">92</span> / 100</p>
+          </div>
+          <div class="box three">
+            <p class="wrap">
+              <img src="assets/images/icon-verbal.svg" alt="a svg for verbal" />
+              Verbal
+            </p>
+            <p><span class="user-score">61</span> / 100</p>
+          </div>
+          <div class="box four">
+            <p class="wrap">
+              <img src="assets/images/icon-visual.svg" alt="a svg for visual" />
+              Visual
+            </p>
+            <p><span class="user-score">72</span> / 100</p>
+          </div>
+        </div>
+        <div class="btn-wrap"><button type="button">Continue</button></div>
+      </section>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a
+        href="https://www.frontendmentor.io?ref=challenge"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Abhishek Kumar</a>.
+    </footer>
+  </body>
+</html>
